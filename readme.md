@@ -10,6 +10,13 @@
 - Integrated [pre-commit](https://pre-commit.com/) and [ruff](https://docs.astral.sh/ruff/), re-formatted all files
 - Miscellaneous refactoring / file renaming / etc.
 
+## Niimbot B21S over USB
+
+If a **B21S** feeds paper but prints blank labels over USB, use the standalone
+driver in [`b21s/`](b21s/README.md): `python b21s/usb_print.py label.png`.
+It documents the B21S protocol quirks (no `PrintClear`, 6-byte page size with
+copies, real row pixel counts).
+
 ## Installation
 
 Recommended method is to use [poetry](https://python-poetry.org) and install with `poetry install`. However `requirements.txt` is also provided for convenience. Project is tested on Python 3.11, but should work on other versions.
